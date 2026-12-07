@@ -1,0 +1,1 @@
+{"base":"http://localhost:8080","height":720,"shots":[{"file":"1-start.jpg","path":"/?shot=start&seed=1"},{"file":"2-play.jpg","path":"/?shot=play&seed=1"},{"file":"3-puzzle.jpg","path":"/?shot=puzzle&seed=1"},{"file":"4-end.jpg","path":"/?shot=end&seed=1"}],"width":1280}
